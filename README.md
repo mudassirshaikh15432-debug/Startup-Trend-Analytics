@@ -113,8 +113,8 @@ streamlit run streamlit_app.py
 
 ## 👨‍💻 Developed By
 
-**Your Name**
+**MOHMED MUDASSIR**
 
-B.Tech CSE
+DIPLOMA IN AI & ML
 
 Natural Language Processing Mini Project
